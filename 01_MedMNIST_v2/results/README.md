@@ -12,6 +12,7 @@ Copy the notebook outputs here when the runs finish (from `MyDrive/cse590_projec
 |---|---|---|
 | Paper (Yang et al., 2023, Table 3) | 0.983 | 0.907 |
 | Official code, my run | [__ ± __] | [__ ± __] |
+| Official + SE attention (architecture) | [__ ± __] | [__ ± __] |
 | + ImageNet initialisation | [__ ± __] | [__ ± __] |
 | + Augmentation | [__ ± __] | [__ ± __] |
 | + SimCLR pre-training | [__ ± __] | [__ ± __] |

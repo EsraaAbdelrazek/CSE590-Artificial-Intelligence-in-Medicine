@@ -32,7 +32,13 @@ Results reported in the paper (Table 3, test set) on the datasets used in the pr
 ### Part A: official implementation
 The authors' `ResNet18` for 28×28 images (`MedMNIST2D/models.py`) and their recipe from `train_and_eval_pytorch.py`: Adam, learning rate 0.001, batch size 128, 100 epochs, learning rate ×0.1 at 50% and 75% of training, cross-entropy (BCE for multi-label), normalisation with mean 0.5 / std 0.5, no augmentation, model selection by best validation AUC, and the official `medmnist.Evaluator` for AUC and ACC. The only addition is a checkpoint on Google Drive after every epoch.
 
-### Part B: improvements (each row adds one change to the row above)
+### Part B1: architecture improvement (compared with Part A)
+
+| Row | Change | Motivation |
+|---|---|---|
+| Official + SE attention | a Squeeze-and-Excitation block (Hu et al., 2018; reduction 16) in each of the 8 residual blocks of the official ResNet-18, placed after the second batch norm and before the shortcut is added; same recipe, random initialisation, no augmentation; +0.09 M parameters (11.17 M → 11.26 M) | ResNet-18 weights all feature channels equally; SE learns a weight per channel for each image (channel attention, the counterpart of the spatial attention gates of paper 2) |
+
+### Part B2: training improvements (each row adds one change to the row above)
 
 | Row | Change | Motivation |
 |---|---|---|
