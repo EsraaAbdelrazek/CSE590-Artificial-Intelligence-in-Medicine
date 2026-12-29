@@ -1,0 +1,11 @@
+# Python 3.10+; the notebooks install what Colab lacks automatically
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+medmnist>=3.0      # 01_MedMNIST_v2
+monai>=1.3         # 02_Attention_Gated_Networks
+nibabel            # 02_Attention_Gated_Networks

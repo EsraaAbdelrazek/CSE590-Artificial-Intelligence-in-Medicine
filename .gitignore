@@ -1,0 +1,19 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data and checkpoints created by the notebooks (kept on Google Drive, not in git)
+data/
+cse590_project/
+*.pt
+*.pth
+*.npz
+*.tar
+*.nii.gz
+
+# official repositories cloned by the notebooks
+experiments/
+Attention-Gated-Networks/
+
+.DS_Store
