@@ -7,7 +7,7 @@
 |---|---|
 | Main notebook (2D, free Colab) | [`notebooks/attention_gated_networks_2D_official_plus_improvements.ipynb`](notebooks/attention_gated_networks_2D_official_plus_improvements.ipynb) · [Open in Colab](https://colab.research.google.com/github/EsraaAbdelrazek/CSE590-Artificial-Intelligence-in-Medicine/blob/main/02_Attention_Gated_Networks/notebooks/attention_gated_networks_2D_official_plus_improvements.ipynb) |
 | Full 3D notebook (optional) | [`notebooks/attention_gated_networks_3D_official_plus_improvements.ipynb`](notebooks/attention_gated_networks_3D_official_plus_improvements.ipynb) · [Open in Colab](https://colab.research.google.com/github/EsraaAbdelrazek/CSE590-Artificial-Intelligence-in-Medicine/blob/main/02_Attention_Gated_Networks/notebooks/attention_gated_networks_3D_official_plus_improvements.ipynb) |
-| Presentation | [`presentation/Attention_Gated_Networks_Review_and_Implementation.pdf`](presentation/Attention_Gated_Networks_Review_and_Implementation.pdf) (39 slides) |
+| Presentation | [`presentation/Attention_Gated_Networks_Review_and_Implementation.pdf`](presentation/Attention_Gated_Networks_Review_and_Implementation.pdf) (43 slides) |
 | Results | [`results/`](results) |
 
 ## The paper
